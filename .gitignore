@@ -1,0 +1,14 @@
+# Maven
+target/
+.allure/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Allure HTML folder (мы пушим zip вместо папки)
+allure-report/
+
+# OS
+.DS_Store
